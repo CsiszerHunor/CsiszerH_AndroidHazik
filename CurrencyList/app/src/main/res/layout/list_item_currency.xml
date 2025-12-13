@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:background="#EFEFEF"> <ImageView
+    android:id="@+id/ivFlag"
+    android:layout_width="40dp"
+    android:layout_height="30dp"
+    android:scaleType="centerCrop"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    tools:src="@drawable/ic_launcher_background" />
+
+    <TextView
+        android:id="@+id/tvCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="EUR"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/ivFlag"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Euro"
+        android:textColor="@android:color/darker_gray"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tvCode"
+        app:layout_constraintTop_toBottomOf="@id/tvCode" />
+
+    <TextView
+        android:id="@+id/tvBuyPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="4.4100 RON"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvCode" />
+
+    <TextView
+        android:id="@+id/tvBuyLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cumpără"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/tvBuyPrice"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvBuyPrice" />
+
+    <TextView
+        android:id="@+id/tvSellPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="4.5500 RON"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvBuyPrice" />
+
+    <TextView
+        android:id="@+id/tvSellLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vinde"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/tvSellPrice"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvSellPrice" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
